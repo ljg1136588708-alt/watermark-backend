@@ -1,0 +1,8 @@
+node_modules/
+downloads/
+uploads/
+*.exe
+*.mp4
+*.txt
+*.log
+.env
